@@ -1,0 +1,44 @@
+[
+  {
+    "numed": 12,
+    "nom": "bialahy",
+    "nbJours": 14,
+    "tauxJournalier": 450,
+    "prestation": 6300
+  },
+  {
+    "numed": 10,
+    "nom": "kambatsoa",
+    "nbJours": 2,
+    "tauxJournalier": 200,
+    "prestation": 400
+  },
+  {
+    "numed": 16,
+    "nom": "Dr.saholy",
+    "nbJours": 150,
+    "tauxJournalier": 200,
+    "prestation": 30000
+  },
+  {
+    "numed": 1,
+    "nom": "rakoto",
+    "nbJours": 21,
+    "tauxJournalier": 500,
+    "prestation": 10500
+  },
+  {
+    "numed": 5,
+    "nom": "Dr.faly",
+    "nbJours": 44,
+    "tauxJournalier": 2000,
+    "prestation": 88000
+  },
+  {
+    "numed": 101,
+    "nom": "velo",
+    "nbJours": 11,
+    "tauxJournalier": 5000,
+    "prestation": 55000
+  }
+]
